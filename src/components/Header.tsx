@@ -1,6 +1,9 @@
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logo from "@/assets/logo-evolua.png";
+
+const WHATSAPP_LINK = "https://wa.me/5511999999999"; // Substitua pelo número real
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -8,8 +11,8 @@ const Header = () => {
   const navLinks = [
     { href: "#inicio", label: "Início" },
     { href: "#servicos", label: "Serviços" },
+    { href: "#depoimentos", label: "Depoimentos" },
     { href: "#sobre", label: "Sobre" },
-    { href: "#contato", label: "Contato" },
   ];
 
   return (
@@ -18,10 +21,11 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#inicio" className="flex items-center">
-            <span className="text-2xl md:text-3xl font-extrabold">
-              <span className="text-gradient">EVOLUA</span>
-              <span className="text-foreground">.VC</span>
-            </span>
+            <img 
+              src={logo} 
+              alt="Evolua.VC" 
+              className="h-10 md:h-12 w-auto"
+            />
           </a>
 
           {/* Desktop Navigation */}
@@ -39,8 +43,14 @@ const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button className="gradient-primary text-white font-semibold px-6 hover:opacity-90 transition-opacity">
-              Agendar Consultoria
+            <Button 
+              className="gradient-primary text-white font-semibold px-6 hover:opacity-90 transition-opacity"
+              asChild
+            >
+              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                <MessageCircle className="mr-2 h-4 w-4" />
+                Fale Conosco
+              </a>
             </Button>
           </div>
 
@@ -68,8 +78,14 @@ const Header = () => {
                   {link.label}
                 </a>
               ))}
-              <Button className="gradient-primary text-white font-semibold w-full mt-2 hover:opacity-90 transition-opacity">
-                Agendar Consultoria
+              <Button 
+                className="gradient-primary text-white font-semibold w-full mt-2 hover:opacity-90 transition-opacity"
+                asChild
+              >
+                <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="mr-2 h-4 w-4" />
+                  Fale Conosco
+                </a>
               </Button>
             </div>
           </nav>
