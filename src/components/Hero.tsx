@@ -76,28 +76,32 @@ const Hero = () => {
         {/* Steps Section */}
         <div className="relative">
           <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
-            {steps.map((step, index) => <div key={step.number} className="relative flex flex-col items-center h-full">
-                {/* Step Card - min-h-[240px] ensures equal height */}
-                <div className="bg-card rounded-2xl shadow-lg p-8 border border-border text-center w-full hover:shadow-xl transition-shadow flex-col min-h-[240px] text-primary flex items-center justify-center gap-[10px]">
+            {steps.map((step, index) => (
+              <div key={step.number} className="relative flex flex-col items-center h-full">
+                {/* Step Card */}
+                <div className="bg-card rounded-2xl shadow-lg p-8 border border-border text-center w-full hover:shadow-xl transition-shadow h-[280px] flex flex-col">
                   {/* Number Circle */}
-                  <div className="w-14 h-14 rounded-full gradient-accent flex items-center justify-center mx-auto mb-6 shadow-md shrink-0">
+                  <div className="w-14 h-14 rounded-full gradient-accent flex items-center justify-center mx-auto mb-4 shadow-md flex-shrink-0">
                     <span className="text-xl font-bold text-white">{step.number}</span>
                   </div>
 
-                  <h3 className="text-lg font-bold text-foreground mb-3 shrink-0">
+                  <h3 className="text-lg font-bold text-foreground mb-3 flex-shrink-0">
                     {step.title}
                   </h3>
 
-                  <p className="text-muted-foreground text-sm leading-relaxed flex-1">
+                  <p className="text-muted-foreground text-sm leading-relaxed flex-grow flex items-center justify-center">
                     {step.description}
                   </p>
                 </div>
 
                 {/* Arrow Connector */}
-                {index < steps.length - 1 && <div className="hidden md:flex absolute top-1/2 -right-4 lg:-right-5 transform -translate-y-1/2 z-10">
+                {index < steps.length - 1 && (
+                  <div className="hidden md:flex absolute top-1/2 -right-4 lg:-right-5 transform -translate-y-1/2 z-10">
                     <ArrowRight className="w-6 h-6 text-secondary" />
-                  </div>}
-              </div>)}
+                  </div>
+                )}
+              </div>
+            ))}
           </div>
         </div>
       </div>
