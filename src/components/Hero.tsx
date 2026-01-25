@@ -1,40 +1,29 @@
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo-evolua.png";
-
 const WHATSAPP_LINK = "https://wa.me/5511999999999"; // Substitua pelo número real
 
 const Hero = () => {
-  const steps = [
-    {
-      number: 1,
-      title: "Diagnóstico estratégico",
-      description: "Analisamos seu LinkedIn e ajustamos para ficar nas primeiras posições.",
-    },
-    {
-      number: 2,
-      title: "Sessão Individual",
-      description: "Sessão de 1h30 para ajustes e treinamento focado nos 4 pilares.",
-    },
-    {
-      number: 3,
-      title: "Acompanhamento Estratégico",
-      description: "Sessão de 30 minutos para eventuais ajustes e otimização.",
-    },
-  ];
-
-  return (
-    <section id="inicio" className="pt-32 pb-20 overflow-hidden">
+  const steps = [{
+    number: 1,
+    title: "Diagnóstico estratégico",
+    description: "Analisamos seu LinkedIn e ajustamos para ficar nas primeiras posições."
+  }, {
+    number: 2,
+    title: "Sessão Individual",
+    description: "Sessão de 1h30 para ajustes e treinamento focado nos 4 pilares."
+  }, {
+    number: 3,
+    title: "Acompanhamento Estratégico",
+    description: "Sessão de 30 minutos para eventuais ajustes e otimização."
+  }];
+  return <section id="inicio" className="pt-32 pb-20 overflow-hidden">
       <div className="container mx-auto px-4">
         {/* Main Hero Content */}
         <div className="text-center max-w-4xl mx-auto mb-16">
           {/* Logo */}
           <div className="flex justify-center mb-8">
-            <img 
-              src={logo} 
-              alt="Evolua.VC" 
-              className="h-16 md:h-20 w-auto"
-            />
+            <img src={logo} alt="Evolua.VC" className="h-16 md:h-20 w-auto" />
           </div>
 
           {/* Badge */}
@@ -63,11 +52,7 @@ const Hero = () => {
           </p>
 
           <div className="flex justify-center">
-            <Button
-              size="lg"
-              className="gradient-primary text-white font-semibold text-lg px-8 py-6 rounded-xl shadow-lg hover:shadow-xl hover:opacity-90 transition-all"
-              asChild
-            >
+            <Button size="lg" className="gradient-primary text-white font-semibold text-lg px-8 py-6 rounded-xl shadow-lg hover:shadow-xl hover:opacity-90 transition-all" asChild>
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="mr-2 h-5 w-5" />
                 Quero Evoluir
@@ -91,10 +76,9 @@ const Hero = () => {
         {/* Steps Section */}
         <div className="relative">
           <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
-            {steps.map((step, index) => (
-              <div key={step.number} className="relative flex flex-col items-center h-full">
+            {steps.map((step, index) => <div key={step.number} className="relative flex flex-col items-center h-full">
                 {/* Step Card - min-h-[240px] ensures equal height */}
-                <div className="bg-card rounded-2xl shadow-lg p-8 border border-border text-center w-full hover:shadow-xl transition-shadow flex flex-col min-h-[240px]">
+                <div className="bg-card rounded-2xl shadow-lg p-8 border border-border text-center w-full hover:shadow-xl transition-shadow flex-col min-h-[240px] text-primary flex items-center justify-center gap-[10px]">
                   {/* Number Circle */}
                   <div className="w-14 h-14 rounded-full gradient-accent flex items-center justify-center mx-auto mb-6 shadow-md shrink-0">
                     <span className="text-xl font-bold text-white">{step.number}</span>
@@ -110,18 +94,13 @@ const Hero = () => {
                 </div>
 
                 {/* Arrow Connector */}
-                {index < steps.length - 1 && (
-                  <div className="hidden md:flex absolute top-1/2 -right-4 lg:-right-5 transform -translate-y-1/2 z-10">
+                {index < steps.length - 1 && <div className="hidden md:flex absolute top-1/2 -right-4 lg:-right-5 transform -translate-y-1/2 z-10">
                     <ArrowRight className="w-6 h-6 text-secondary" />
-                  </div>
-                )}
-              </div>
-            ))}
+                  </div>}
+              </div>)}
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Hero;
