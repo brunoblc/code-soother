@@ -10,8 +10,8 @@ const Hero = () => {
     description: "Analisamos seu LinkedIn e ajustamos para ficar nas primeiras posições."
   }, {
     number: 2,
-    title: "Sessão Individual",
-    description: "Sessão de 1h30 para ajustes e treinamento focado nos 4 pilares."
+    title: "Sessões Individuais",
+    description: "2 sessões de 1h para ajustes e treinamento focado nos 4 pilares."
   }, {
     number: 3,
     title: "Acompanhamento Estratégico",
@@ -33,22 +33,12 @@ const Hero = () => {
           </div>
 
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight mb-6">
-            Seu LinkedIn está te fazendo ser{" "}
-            <span className="text-gradient">encontrado</span>{" "}
-            ou ignorado?
+            Transforme seu perfil profissional em uma{" "}
+            <span className="text-gradient">marca que atrai entrevistas</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-4">
-            Oportunidades não aparecem por acaso.
-            <br />
-            <span className="font-semibold text-foreground">Elas aparecem para quem está bem posicionado.</span>
-          </p>
-
-          <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto mb-8">
-            O LinkedIn ranqueia profissionais todos os dias.
-            Enquanto alguns se candidatam, <span className="text-secondary font-medium">outros são procurados</span>.
-            <br />
-            A diferença está na estratégia personalizada de posicionamento.
+          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
+            Ajudamos você a se destacar no mercado com perfis de LinkedIn estratégicos e currículos que conquistam recrutadores.
           </p>
 
           <div className="flex justify-center">
@@ -61,16 +51,23 @@ const Hero = () => {
           </div>
 
           {/* Statistics */}
-          <div className="grid grid-cols-2 gap-6 pt-12 mt-12 border-t border-border max-w-2xl mx-auto">
-            <div>
-              <p className="text-2xl md:text-3xl font-bold text-gradient">100%</p>
-              <p className="text-sm text-muted-foreground">Perfil otimizado às regras do LinkedIn</p>
+          <div className="grid grid-cols-3 gap-6 pt-12 mt-12 border-t border-border max-w-3xl mx-auto">
+            <div className="text-center">
+              <p className="text-2xl md:text-3xl font-bold text-gradient">150+</p>
+              <p className="text-sm text-muted-foreground">Perfis otimizados</p>
             </div>
-            <div>
-              <p className="text-2xl md:text-3xl font-bold text-gradient">100%</p>
-              <p className="text-sm text-muted-foreground">Vamos alcançar sua satisfação</p>
+            <div className="text-center">
+              <p className="text-2xl md:text-3xl font-bold text-gradient">95%</p>
+              <p className="text-sm text-muted-foreground">Satisfação</p>
+            </div>
+            <div className="text-center">
+              <p className="text-2xl md:text-3xl font-bold text-gradient">15x</p>
+              <p className="text-sm text-muted-foreground">Mais visibilidade*</p>
             </div>
           </div>
+          <p className="text-xs text-muted-foreground mt-4 italic">
+            *Pode variar para + ou para - de acordo com cada perfil
+          </p>
         </div>
 
         {/* Steps Section */}
