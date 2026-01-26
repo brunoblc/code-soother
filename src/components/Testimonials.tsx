@@ -7,15 +7,16 @@ import {
 } from "@/components/ui/carousel";
 
 // Importe suas imagens aqui da pasta src/assets/testimonials/
-// Exemplo:
-// import depoimento1 from "@/assets/testimonials/depoimento1.png";
-// import depoimento2 from "@/assets/testimonials/depoimento2.png";
+import depoimento1 from "@/assets/testimonials/depoimento1.png";
+import depoimento2 from "@/assets/testimonials/depoimento2.png";
+import depoimento3 from "@/assets/testimonials/depoimento3.png";
 
 // Adicione as imagens importadas neste array
 const testimonialImages: string[] = [
-  // depoimento1,
-  // depoimento2,
-  // Adicione mais imports aqui
+  depoimento1,
+  depoimento2,
+  depoimento3,
+  // Para adicionar mais: importe a imagem acima e adicione aqui
 ];
 
 const Testimonials = () => {
