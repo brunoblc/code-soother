@@ -26,9 +26,12 @@ const CTA = () => {
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
               Pronto para dar o próximo passo na sua carreira?
             </h2>
-            <p className="text-lg md:text-xl text-white/90 mb-8">
+            <p className="text-lg md:text-xl text-white/90 mb-4">
               Agende uma consultoria e descubra como podemos
               transformar seu perfil profissional em uma máquina de oportunidades.
+            </p>
+            <p className="text-xl md:text-2xl font-semibold text-white mb-8">
+              🎁 Agende uma conversa de 15 minutos gratuita
             </p>
 
             <Button
