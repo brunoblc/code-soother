@@ -1,7 +1,7 @@
 import { Linkedin, Instagram } from "lucide-react";
 import logo from "@/assets/logo-evolua.png";
 
-const WHATSAPP_LINK = "https://wa.me/5511999999999"; // Substitua pelo número real
+const WHATSAPP_LINK = "https://wa.me/5511917208762";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -23,14 +23,18 @@ const Footer = () => {
             </p>
             <div className="flex gap-4">
               <a
-                href="#"
+                href="https://linkedin.com/in/evolua-vc"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"
                 aria-label="LinkedIn"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://instagram.com/evolua.vc"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"
                 aria-label="Instagram"
               >

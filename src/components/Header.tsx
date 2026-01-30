@@ -3,7 +3,7 @@ import { Menu, X, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo-evolua.png";
 
-const WHATSAPP_LINK = "https://wa.me/5511999999999"; // Substitua pelo número real
+const WHATSAPP_LINK = "https://wa.me/5511917208762";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
