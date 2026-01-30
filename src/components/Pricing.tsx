@@ -1,7 +1,7 @@
 import { MessageCircle, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const WHATSAPP_LINK = "https://wa.me/5511999999999"; // Substitua pelo número real
+const WHATSAPP_LINK = "https://wa.me/5511917208762";
 
 const Pricing = () => {
   const benefits = [
