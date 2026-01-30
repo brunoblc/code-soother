@@ -48,11 +48,10 @@ const Pricing = () => {
               {/* Pricing */}
               <div className="p-8 text-center border-b border-border">
                 <div className="mb-2">
-                  <span className="text-4xl md:text-5xl font-bold text-foreground">12x</span>
-                  <span className="text-2xl md:text-3xl font-bold text-foreground"> de R$ 37,96</span>
+                  <span className="text-4xl md:text-5xl font-bold text-foreground">R$ 367,00</span>
                 </div>
                 <p className="text-muted-foreground">
-                  ou <span className="font-semibold text-foreground">R$ 367,00</span> à vista
+                  Pagamento único
                 </p>
               </div>
 
