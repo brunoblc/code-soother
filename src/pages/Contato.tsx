@@ -8,6 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 import logo from "@/assets/logo-evolua.png";
 
 const WHATSAPP_LINK = "https://wa.me/5511917208762";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycby2EmQRrlicGuGArP4G1VDoMLfFuriKCAhRpPNug4RqGVrAosp60heumC5KiFV20frF/exec";
 
 const Contato = () => {
   const { toast } = useToast();
@@ -48,13 +49,16 @@ const Contato = () => {
     setIsSubmitting(true);
 
     try {
-      // TODO: Integrar com Pipefy via Edge Function
-      // Os dados do formulário estão em `formData`
-      // { nome, email, celular }
-      console.log("Dados do formulário:", formData);
-
-      // Simula envio
-      await new Promise((resolve) => setTimeout(resolve, 1000));
+      const response = await fetch(GOOGLE_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          nome: formData.nome.trim(),
+          email: formData.email.trim(),
+          celular: formData.celular.trim(),
+        }),
+      });
 
       setIsSubmitted(true);
       toast({
